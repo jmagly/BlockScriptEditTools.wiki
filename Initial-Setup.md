@@ -22,7 +22,7 @@ Step 5:
 Step 6:
 ![Extract zip with templates](http://josephmagly.com/BSETManual/img/initial_setup/script/step06.PNG)
 
-Step 7:
+Step 7: Note: You only need to edit this path if the default does not work with your install.
 ![Extract zip with templates](http://josephmagly.com/BSETManual/img/initial_setup/script/step07.PNG)
 
 Step 8:
