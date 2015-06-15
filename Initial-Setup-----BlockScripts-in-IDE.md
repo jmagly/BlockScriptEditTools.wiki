@@ -22,7 +22,7 @@ Step 5: Overwrite any files
 Step 6: Start Visual Studio and create a new project
 ![Start Visual Studio and create a new project](http://josephmagly.com/BSETManual/img/initial_setup/script/step06.PNG)
 
-Step 7: Edit SpaceEngineers install location Note: You only need to edit this path if the default does not work with your install.(if not skip to step 10)
+Step 7: Edit SpaceEngineers install location Note: You only need to edit this path if the default does not work with your install. Skip to step 10 if the default path is correct for you.
 ![Edit SpaceEngineers install location](http://josephmagly.com/BSETManual/img/initial_setup/script/step07.PNG)
 
 Step 8: Unload project
