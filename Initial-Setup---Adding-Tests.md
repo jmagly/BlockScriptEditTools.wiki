@@ -1,14 +1,14 @@
 Step 1:
-![Extract zip with templates](http://josephmagly.com/BSETManual/img/initial_setup/script/step01.PNG)
+![Extract zip with templates](http://josephmagly.com/BSETManual/img/test/script/step01.PNG)
 
 Step 2:
-![Extract zip with templates](http://josephmagly.com/BSETManual/img/initial_setup/script/step02.PNG)
+![Extract zip with templates](http://josephmagly.com/BSETManual/img/test/script/step02.PNG)
 
 Step 3:
-![Extract zip with templates](http://josephmagly.com/BSETManual/img/initial_setup/script/step03.PNG)
+![Extract zip with templates](http://josephmagly.com/BSETManual/img/test/script/step03.PNG)
 
 Step 4:
-![Extract zip with templates](http://josephmagly.com/BSETManual/img/initial_setup/script/step04.PNG)
+![Extract zip with templates](http://josephmagly.com/BSETManual/img/test/script/step04.PNG)
 
 Step 5:
 ![Extract zip with templates](http://josephmagly.com/BSETManual/img/test/script/step05.PNG)
