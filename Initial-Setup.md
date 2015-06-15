@@ -1,3 +1,5 @@
+Before Starting : [Download the Block Script Templates for BSET](http://josephmagly.com/BSETManual/BSET_Templates_1.0.0-ALPHA.zip)
+
 Step 1:
 ![Extract zip with templates](http://josephmagly.com/BSETManual/img/initial_setup/script/step01.PNG)
 
