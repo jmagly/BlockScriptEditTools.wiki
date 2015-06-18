@@ -2,6 +2,7 @@
 1. Download the Visual Studio template [installer](http://josephmagly.com/BSETManual/VSIXBlockScriptProjectTemplates.vsix)
 2. Double click the file once downloaded
 3. Follow the wizard to install templates.
+4. Done!
 
 ## Option 2 - Manual Template Install
 
