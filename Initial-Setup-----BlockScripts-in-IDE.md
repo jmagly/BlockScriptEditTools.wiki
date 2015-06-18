@@ -14,5 +14,3 @@ Step 4: [Reload project](http://josephmagly.com/BSETManual/img/initial_setup/scr
 
 Step 5: [All done!](http://josephmagly.com/BSETManual/img/initial_setup/script/step010.PNG) Ready to create.
 [![All done!](http://josephmagly.com/BSETManual/img/initial_setup/script/step010.PNG)](http://josephmagly.com/BSETManual/img/initial_setup/script/step010.PNG)
-
-For those who wish to use these tools and templates with existing projects see the [nuget package](https://www.nuget.org/packages/SEBSET/).
