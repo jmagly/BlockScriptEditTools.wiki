@@ -17,7 +17,7 @@ Templates are available as both simple VISX install or manual download of a zip 
 
 5. [Create a new Block Script Test](https://github.com/jmagly/BlockScriptEditTools/wiki/Adding-a-new-Block-Script-Test)*
 
-* Tests are optional and do not need to be used to use BSET for easy block script development.
+*Tests are optional and do not need to be used to use BSET for easy block script development.
 
 For those who wish to use these tools and templates with existing projects see the [nuget package](https://www.nuget.org/packages/SEBSET/).
 
