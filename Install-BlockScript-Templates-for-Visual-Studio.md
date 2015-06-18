@@ -1,9 +1,9 @@
-# Option 1 - Auto-Install Templates for Block Scripts
+## Option 1 - Auto-Install Templates for Block Scripts
 1. Download the Visual Studio template [installer](http://josephmagly.com/BSETManual/VSIXBlockScriptProjectTemplates.vsix)
 2. Double click the file once downloaded
 3. Follow the wizard to install templates.
 
-# Option 2 - Manual Template Install
+## Option 2 - Manual Template Install
 
 Before Starting : [Download the Block Script Templates for BSET](http://josephmagly.com/BSETManual/BSET_Templates_1.0.0-ALPHA.zip)
 
