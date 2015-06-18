@@ -1,5 +1,5 @@
-Step 1:
-![Extract zip with templates](http://josephmagly.com/BSETManual/img/initial_setup/test/step01.PNG)
+Step 1: [Right Click Solution > Add > New Project](http://josephmagly.com/BSETManual/img/initial_setup/test/step01.PNG)
+[![Right Click Solution > Add > New Project](http://josephmagly.com/BSETManual/img/initial_setup/test/step01.PNG)](http://josephmagly.com/BSETManual/img/initial_setup/test/step01.PNG)
 
 Step 2:
 ![Extract zip with templates](http://josephmagly.com/BSETManual/img/initial_setup/test/step02.PNG)
