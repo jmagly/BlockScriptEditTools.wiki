@@ -1,8 +1,11 @@
 Follow these step-by-step instructions to quickly edit and test block scripts in Visual Studio (this code works in other versions but the templates are only for Visual Studio for now). 
 
-For those who wish to use these tools and templates with existing projects see the [nuget package](https://www.nuget.org/packages/SEBSET/).
+# Option 1 - Auto-Install Templates for Block Scripts
 
 Now Available - [Quick Deployment of Templates through VISX Package, just download and double click the package](http://josephmagly.com/BSETManual/VSIXBlockScriptProjectTemplates.vsix)
+
+
+# Option 2 - Manual Template Install
 
 Before Starting : [Download the Block Script Templates for BSET](http://josephmagly.com/BSETManual/BSET_Templates_1.0.0-ALPHA.zip)
 
