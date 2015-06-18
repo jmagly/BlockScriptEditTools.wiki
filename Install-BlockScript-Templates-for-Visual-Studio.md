@@ -20,4 +20,6 @@ Step 4: [Overwrite any folders](http://josephmagly.com/BSETManual/img/initial_se
 [![Overwrite any folders](http://josephmagly.com/BSETManual/img/initial_setup/script/step04.PNG)](http://josephmagly.com/BSETManual/img/initial_setup/script/step04.PNG)
 
 Step 5: [Overwrite any files](http://josephmagly.com/BSETManual/img/initial_setup/script/step05.PNG)
-[![Overwrite any files]
+[![Overwrite any files](http://josephmagly.com/BSETManual/img/initial_setup/script/step05.PNG)
+
+All Done!
