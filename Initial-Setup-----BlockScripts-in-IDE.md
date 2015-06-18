@@ -5,7 +5,7 @@ For those who wish to use these tools and templates with existing projects see t
 Before Starting : [Download the Block Script Templates for BSET](http://josephmagly.com/BSETManual/BSET_Templates_1.0.0-ALPHA.zip)
 
 Step 1: [Extract zip with templates](http://josephmagly.com/BSETManual/img/initial_setup/script/step01.PNG)
-![Extract zip with templates](http://josephmagly.com/BSETManual/img/initial_setup/script/step01.PNG)
+[![Extract zip with templates](http://josephmagly.com/BSETManual/img/initial_setup/script/step01.PNG)](http://josephmagly.com/BSETManual/img/initial_setup/script/step01.PNG)
 
 Step 2:  [Copy Templates from Temp Area](http://josephmagly.com/BSETManual/img/initial_setup/script/step02.PNG)
 ![Copy Templates from Temp Area](http://josephmagly.com/BSETManual/img/initial_setup/script/step02.PNG)
