@@ -1,4 +1,4 @@
-# What is BlockScriptEditTools
+# What is BlockScriptEditTools?
 A set of templates and some basic support libraries that support 2 main functions:
 
 1. Building custom block scripts easily in an IDE without adding anything unnecessary to the script itself.
