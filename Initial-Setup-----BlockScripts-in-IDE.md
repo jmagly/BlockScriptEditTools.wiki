@@ -2,6 +2,8 @@ Follow these step-by-step instructions to quickly edit and test block scripts in
 
 For those who wish to use these tools and templates with existing projects see the [nuget package](https://www.nuget.org/packages/SEBSET/).
 
+Now Available - [Quick Deployment of Templates through VISX Package, just download and double click the package](http://josephmagly.com/BSETManual/VSIXBlockScriptProjectTemplates.vsix)
+
 Before Starting : [Download the Block Script Templates for BSET](http://josephmagly.com/BSETManual/BSET_Templates_1.0.0-ALPHA.zip)
 
 Step 1: [Extract zip with templates](http://josephmagly.com/BSETManual/img/initial_setup/script/step01.PNG)
