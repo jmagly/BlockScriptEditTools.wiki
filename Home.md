@@ -2,10 +2,11 @@
 A set of templates and some basic support libraries that support 2 main functions:
 
 1. Building custom block scripts easily in an IDE without adding anything unnecessary to the script itself.
+
 2. Provide support for scripts to be analyzed, shared and tested using standard .NET tools and projects.
 
 ## Getting Started
-Templates are available as both simple VISX install or manual download of a zip file. Once installed you will be able to quickly create new block script projects with all the correct references to game dependant libraries. You only need to supply the location of your Space Engineers installation. 
+Templates are available as both simple VISX install or manual download of a zip file. Once installed you will be able to quickly create new block script projects with all the correct references to game dependent libraries. You only need to supply the location of your Space Engineers installation. 
 
 1. [Install Templates](https://github.com/jmagly/BlockScriptEditTools/wiki/Install-BlockScript-Templates-for-Visual-Studio)
 
